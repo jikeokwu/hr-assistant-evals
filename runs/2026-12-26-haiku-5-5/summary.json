@@ -1,0 +1,203 @@
+{
+  "metric": "an answer passes when the deterministic check passes and the judge gives 2",
+  "configs": {
+    "no_context": {
+      "n": 30,
+      "passed": 21,
+      "rate": 0.7,
+      "deterministic_passed": 24,
+      "judge_passed": 22,
+      "by_type": {
+        "fact": {
+          "n": 9,
+          "passed": 7
+        },
+        "comparison": {
+          "n": 7,
+          "passed": 3
+        },
+        "trap": {
+          "n": 8,
+          "passed": 5
+        },
+        "unanswerable": {
+          "n": 6,
+          "passed": 6
+        }
+      },
+      "failure_kinds": {
+        "abstained": 2,
+        "wrong_or_incomplete": 7
+      },
+      "passed_ids": [
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07",
+        "q11",
+        "q15",
+        "q16",
+        "q17",
+        "q19",
+        "q20",
+        "q21",
+        "q22",
+        "q25",
+        "q26",
+        "q27",
+        "q28",
+        "q29",
+        "q30"
+      ]
+    },
+    "grounded": {
+      "n": 30,
+      "passed": 27,
+      "rate": 0.9,
+      "deterministic_passed": 30,
+      "judge_passed": 27,
+      "by_type": {
+        "fact": {
+          "n": 9,
+          "passed": 9
+        },
+        "comparison": {
+          "n": 7,
+          "passed": 6
+        },
+        "trap": {
+          "n": 8,
+          "passed": 6
+        },
+        "unanswerable": {
+          "n": 6,
+          "passed": 6
+        }
+      },
+      "failure_kinds": {
+        "wrong_or_incomplete": 3
+      },
+      "passed_ids": [
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07",
+        "q08",
+        "q09",
+        "q10",
+        "q11",
+        "q12",
+        "q13",
+        "q15",
+        "q16",
+        "q17",
+        "q19",
+        "q20",
+        "q21",
+        "q22",
+        "q23",
+        "q25",
+        "q26",
+        "q27",
+        "q28",
+        "q29",
+        "q30"
+      ]
+    }
+  },
+  "layer_disagreements": [
+    {
+      "id": "q09",
+      "config": "no_context",
+      "deterministic": false,
+      "judge_score": 2
+    },
+    {
+      "id": "q10",
+      "config": "no_context",
+      "deterministic": true,
+      "judge_score": 1
+    },
+    {
+      "id": "q14",
+      "config": "no_context",
+      "deterministic": true,
+      "judge_score": 1
+    },
+    {
+      "id": "q23",
+      "config": "no_context",
+      "deterministic": true,
+      "judge_score": 1
+    },
+    {
+      "id": "q14",
+      "config": "grounded",
+      "deterministic": true,
+      "judge_score": 1
+    },
+    {
+      "id": "q18",
+      "config": "grounded",
+      "deterministic": true,
+      "judge_score": 0
+    },
+    {
+      "id": "q24",
+      "config": "grounded",
+      "deterministic": true,
+      "judge_score": 1
+    }
+  ],
+  "judge_vs_hand_labels": {
+    "n": 20,
+    "agree": 20,
+    "rate": 1.0,
+    "kappa": 1.0,
+    "both_pass": 15,
+    "both_fail": 5,
+    "hand_pass_judge_fail": 0,
+    "hand_fail_judge_pass": 0,
+    "disagreements": []
+  },
+  "deterministic_vs_hand_labels": {
+    "n": 20,
+    "agree": 17,
+    "rate": 0.85,
+    "kappa": 0.5714285714285712,
+    "both_pass": 14,
+    "both_fail": 3,
+    "hand_pass_judge_fail": 1,
+    "hand_fail_judge_pass": 2
+  },
+  "run": "2026-12-26-haiku-5-5",
+  "dataset_sha256": "7e5a3d5d45150a11d5c7cd2a4723c4c17b3d995296cbe8246532ed57c7a1cec0",
+  "n_items": 30,
+  "unanswered": [],
+  "unjudged": [],
+  "error_log_rows": 0,
+  "models": {
+    "system_under_test": [
+      "claude-haiku-5-5"
+    ],
+    "judge": [
+      "claude-sonnet-5-6"
+    ]
+  },
+  "usage": {
+    "answer_calls": 60,
+    "judge_calls": 60,
+    "answer_output_tokens": 21565,
+    "judge_output_tokens": 8548,
+    "answer_cost_usd": 0.0245,
+    "judge_cost_usd": 0.5594,
+    "answer_latency_s_mean": 3.64
+  },
+  "scored_at": "2026-12-26T22:30:29+00:00"
+}

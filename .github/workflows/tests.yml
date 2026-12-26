@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests (no model, no network)
+        run: python -m unittest -v
+      - name: Check the evaluation set against its sources
+        run: python -m hreval validate
+      - name: Offline pipeline with the fake model
+        run: python -m hreval run --run "$RUNNER_TEMP/smoke" --model fake --judge rule --out "$RUNNER_TEMP/report"
+      - name: Regression gate on the stored run
+        run: python -m hreval check --run runs/2026-12-26-haiku-5-5 --baseline baseline/baseline.json

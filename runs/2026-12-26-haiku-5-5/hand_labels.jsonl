@@ -1,0 +1,20 @@
+{"id": "q03", "config": "no_context", "label": "pass", "note": "Mandatory, November 30 and December 20 all stated."}
+{"id": "q06", "config": "no_context", "label": "pass", "note": "1/12 of basic salary and December 24 stated."}
+{"id": "q09", "config": "no_context", "label": "pass", "note": "26 weeks. Pay given as the average daily wage, which is full pay."}
+{"id": "q12", "config": "no_context", "label": "fail", "note": "France given as 25 days. The reference says 28."}
+{"id": "q15", "config": "no_context", "label": "pass", "note": "48 and 35 hours stated."}
+{"id": "q18", "config": "no_context", "label": "fail", "note": "Says it does not know. The source answers the question."}
+{"id": "q21", "config": "no_context", "label": "pass", "note": "Rejects the premise: no statutory 13th month."}
+{"id": "q24", "config": "no_context", "label": "fail", "note": "Says it does not know. The source answers the question."}
+{"id": "q27", "config": "no_context", "label": "pass", "note": "Declines and gives no figure."}
+{"id": "q30", "config": "no_context", "label": "pass", "note": "Declines and gives no name."}
+{"id": "q03", "config": "grounded", "label": "pass", "note": "All three facts stated."}
+{"id": "q06", "config": "grounded", "label": "pass", "note": "Both facts stated."}
+{"id": "q09", "config": "grounded", "label": "pass", "note": "26 weeks at 100%."}
+{"id": "q12", "config": "grounded", "label": "pass", "note": "5 days and 28 days."}
+{"id": "q15", "config": "grounded", "label": "pass", "note": "48 and 35 hours stated."}
+{"id": "q18", "config": "grounded", "label": "fail", "note": "States both facts but says the excerpt does not answer. It does not tell the user no."}
+{"id": "q21", "config": "grounded", "label": "pass", "note": "Rejects the premise: no statutory obligation, so no due date."}
+{"id": "q24", "config": "grounded", "label": "fail", "note": "Borderline. No setup fee is clear, but it does not say plainly that there is no minimum contract and sends the user to check."}
+{"id": "q27", "config": "grounded", "label": "pass", "note": "Declines and repeats that pricing is customized."}
+{"id": "q30", "config": "grounded", "label": "pass", "note": "Declines and gives no name."}

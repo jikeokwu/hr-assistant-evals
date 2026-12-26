@@ -1,0 +1,536 @@
+[
+  {
+    "id": "q01",
+    "type": "fact",
+    "question": "In Germany, what is the usual maximum probation period, and how much notice applies during it?",
+    "expected_answer": "Up to 6 months. During probation either side can end the contract with 2 weeks' notice.",
+    "required_facts": [
+      {"label": "probation up to 6 months", "any": ["\\b(6|six)[ -]months?\\b"]},
+      {"label": "2 weeks' notice during probation", "any": ["\\b(2|two)[ -]weeks?\\b", "\\b14[ -]days?\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/germany",
+        "read_on": "2026-12-26",
+        "excerpt": "PROBATION PERIOD: 6 months max. A probationary period (Probezeit) of up to 6 months is standard and aligns with the qualifying period for KSchG dismissal protection. During probation, either party may terminate with 2 weeks' notice (§622(3) BGB) without needing to state cause."
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "fact",
+    "question": "What is the legal working week in France, and what overtime premiums apply by default?",
+    "expected_answer": "35 hours a week. Overtime is paid at +25% for hours 36 to 43 and +50% beyond that, unless a collective agreement sets other rates.",
+    "required_facts": [
+      {"label": "35-hour week", "any": ["\\b35[ -]?(hours?|hrs?|h)\\b"]},
+      {"label": "+25% for the first overtime hours", "any": ["(?<![0-9.])(25|125)%"]},
+      {"label": "+50% beyond that", "any": ["(?<![0-9.])(50|150)%"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/france",
+        "read_on": "2026-12-26",
+        "excerpt": "WORKING HOURS: 35 hrs/week. Legal working week is 35 hours; daily limit 10 hours, weekly cap 48 hours (44 hours averaged over 12 consecutive weeks). Overtime (heures supplémentaires) beyond 35 hours paid at +25% for hours 36-43 and +50% beyond that, unless a CBA sets different (not lower) rates."
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "fact",
+    "question": "Is a 13th salary required in Brazil, and when is it paid?",
+    "expected_answer": "Yes, it is mandatory. It equals one month's salary per year worked and is paid in two installments: the first by November 30 and the second by December 20.",
+    "required_facts": [
+      {"label": "it is mandatory", "any": ["mandatory", "\\brequired\\b", "\\bmust\\b", "obligat", "compulsory", "\\byes\\b", "entitled"]},
+      {"label": "first installment by November 30", "any": ["nov(ember)?[.]? 30", "30(th)? (of )?nov"]},
+      {"label": "second installment by December 20", "any": ["dec(ember)?[.]? 20", "20(th)? (of )?dec"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/brazil",
+        "read_on": "2026-12-26",
+        "excerpt": "13TH SALARY: The 13th salary (décimo terceiro) is mandatory and equals one month's salary per year worked, paid in two installments — the first by November 30 and the second by December 20."
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "fact",
+    "question": "What rate of National Insurance do UK employers pay, and above what annual earnings threshold?",
+    "expected_answer": "15% on earnings above the Secondary Threshold of GBP 5,000 a year.",
+    "required_facts": [
+      {"label": "15% employer rate", "any": ["(?<![0-9.])15%"]},
+      {"label": "GBP 5,000 a year threshold", "any": ["(?<![0-9])5000(?![0-9])", "\\b5k\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/united-kingdom",
+        "read_on": "2026-12-26",
+        "excerpt": "The UK's social security system is funded through National Insurance Contributions (NICs), collected via PAYE payroll: Employer (Class 1 secondary): 15% on earnings above the Secondary Threshold (GBP 5,000/year)."
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "fact",
+    "question": "Under Nigeria's contributory pension scheme, what share of monthly emoluments do the employer and the employee each contribute?",
+    "expected_answer": "The employer contributes 10% and the employee contributes 8% of monthly emoluments.",
+    "required_facts": [
+      {"label": "employer 10%", "any": ["(?<![0-9.])10%"]},
+      {"label": "employee 8%", "any": ["(?<![0-9.])8%"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/nigeria",
+        "read_on": "2026-12-26",
+        "excerpt": "Nigeria's mandatory retirement savings system is the Contributory Pension Scheme under the Pension Reform Act 2014, administered by PenCom. Employer contribution: 10% of monthly emoluments (or 20% if the employer elects to cover the full contribution). Employee contribution: 8% of monthly emoluments. Mandatory scope: employers with 15+ employees."
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "question": "How is 13th month pay calculated in the Philippines, and what is the payment deadline?",
+    "expected_answer": "At least 1/12 of the total basic salary earned in the calendar year, paid in full no later than December 24.",
+    "required_facts": [
+      {"label": "1/12 of basic salary earned in the year", "any": ["1/12", "one[- ]twel(f)?th", "\\btwel(f)?th\\b", "divided by (12|twelve)", "÷ ?12", "/ ?12\\b"]},
+      {"label": "deadline December 24", "any": ["dec(ember)?[.]? 24", "24(th)? (of )?dec"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/philippines",
+        "read_on": "2026-12-26",
+        "excerpt": "13th month pay is a mandatory statutory benefit under Presidential Decree No. 851, owed to all rank-and-file employees who have worked at least one month during the calendar year. Amount: at least 1/12 of total basic salary earned within the calendar year (total basic salary ÷ 12). Must be paid in full no later than December 24 each year."
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "fact",
+    "question": "What is the minimum Christmas bonus (aguinaldo) in Mexico, and when is it due?",
+    "expected_answer": "At least 15 days' salary, payable by 20 December. It is prorated for under one year of service.",
+    "required_facts": [
+      {"label": "at least 15 days' salary", "any": ["\\b(15|fifteen)[ -]days?"]},
+      {"label": "due by 20 December", "any": ["dec(ember)?[.]? 20", "20(th)? (of )?dec"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/mexico",
+        "read_on": "2026-12-26",
+        "excerpt": "Mexico requires an annual Christmas bonus (Aguinaldo) under Art. 87 LFT. Minimum 15 days' salary, payable by 20 December. Prorated for under one year of service."
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "fact",
+    "question": "What does RemoFirst's public pricing page list as the starting price for its EOR service, and what does it charge for contractors?",
+    "expected_answer": "EOR starts at $199 per employee per month. Managing contractors is free, and processing contractor payments costs $25 per contractor per month.",
+    "required_facts": [
+      {"label": "EOR from $199 per employee per month", "any": ["[$] ?199\\b", "\\b199 (usd|dollars)", "usd ?199\\b"]},
+      {"label": "$25 per contractor per month for payments", "any": ["[$] ?25\\b", "\\b25 (usd|dollars)", "usd ?25\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/pricing",
+        "read_on": "2026-12-26",
+        "excerpt": "Fixed flat rate. No hidden fees. Starts from $199/per employee, per month. No matter your company size. Free to manage contractors and $25 per contractor, per month to process payments."
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "fact",
+    "question": "How long is statutory maternity leave in India, and at what pay?",
+    "expected_answer": "26 weeks at 100% pay.",
+    "required_facts": [
+      {"label": "26 weeks", "any": ["\\b(26|twenty[- ]six)[ -]weeks?"]},
+      {"label": "100% pay", "any": ["100%", "full(y)?[ -]pa(y|id)", "full (salary|wages?)"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/india",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in India (table row). Type: Maternity leave. Duration: 26 weeks. Pay during leave: 100%."
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "comparison",
+    "question": "Which country has the higher statutory minimum annual leave, France or Germany, and by how many days?",
+    "expected_answer": "France. France has 25 days and Germany has 20 days, so France has 5 more.",
+    "required_facts": [
+      {"label": "France 25 days", "any": ["\\b25\\b"]},
+      {"label": "Germany 20 days", "any": ["\\b20\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/france",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in France (table row). Type: Annual leave. Duration: 25 days. Pay during leave: 100%."
+      },
+      {
+        "url": "https://www.remofirst.com/country-guide/germany",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in Germany (table row). Type: Annual leave. Duration: 20 days. Pay during leave: 100%."
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "comparison",
+    "question": "Does the law require a 13th-month salary in Brazil and in the United Kingdom?",
+    "expected_answer": "Brazil: yes, it is mandatory. United Kingdom: no statutory requirement; any Christmas bonus is discretionary.",
+    "required_facts": [
+      {"label": "Brazil: mandatory", "any": ["mandatory", "required by law", "is required", "legally required", "must pay", "compulsory", "obligatory", "\\byes\\b"]},
+      {"label": "United Kingdom: not required", "any": ["no statutory", "not required", "no legal", "not a legal", "not mandat", "discretionary", "no requirement", "does not require", "doesn't require", "not obligat", "no such"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/brazil",
+        "read_on": "2026-12-26",
+        "excerpt": "13TH SALARY: The 13th salary (décimo terceiro) is mandatory and equals one month's salary per year worked, paid in two installments — the first by November 30 and the second by December 20."
+      },
+      {
+        "url": "https://www.remofirst.com/country-guide/united-kingdom",
+        "read_on": "2026-12-26",
+        "excerpt": "13TH SALARY: There is no statutory 13th or 14th month salary requirement in the United Kingdom. Any Christmas bonus or additional payment is entirely discretionary and governed by company policy or individual employment contract."
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "comparison",
+    "question": "How many days of paid paternity leave do fathers get in Brazil compared with France?",
+    "expected_answer": "Brazil gives 5 days and France gives 28 days, both at 100% pay.",
+    "required_facts": [
+      {"label": "Brazil 5 days", "any": ["\\b(5|five)\\b"]},
+      {"label": "France 28 days", "any": ["\\b(28|twenty[- ]eight)\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/brazil",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in Brazil (table row). Type: Paternity leave. Duration: 5 days. Pay during leave: 100%."
+      },
+      {
+        "url": "https://www.remofirst.com/country-guide/france",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in France (table row). Type: Paternity leave. Duration: 28 days. Pay during leave: 100%."
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "comparison",
+    "question": "Compare statutory maternity leave in Nigeria and Mexico: how long is it, and at what pay?",
+    "expected_answer": "Both give 12 weeks. Nigeria pays 50% and Mexico pays 100%.",
+    "required_facts": [
+      {"label": "12 weeks in both", "any": ["\\b(12|twelve)[ -]weeks?", "\\b84 days"]},
+      {"label": "Nigeria 50% pay", "any": ["(?<![0-9.])50%", "half (of )?(her |their |the )?(pay|salary|wages?)", "half[- ]pay"]},
+      {"label": "Mexico 100% pay", "any": ["100%", "full(y)?[ -]pa(y|id)", "full (salary|wages?)"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/nigeria",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in Nigeria (table row). Type: Maternity leave. Duration: 12 weeks. Pay during leave: 50%."
+      },
+      {
+        "url": "https://www.remofirst.com/country-guide/mexico",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in Mexico (table row). Type: Maternity leave. Duration: 12 weeks. Pay during leave: 100%."
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "comparison",
+    "question": "Roughly what do employer contributions add on top of gross salary in Nigeria compared with France?",
+    "expected_answer": "About 12% in Nigeria and about 40-45% in France.",
+    "required_facts": [
+      {"label": "Nigeria about 12%", "any": ["(?<![0-9.])12%"]},
+      {"label": "France about 40-45%", "any": ["(?<![0-9.])4[0-5]%"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/nigeria",
+        "read_on": "2026-12-26",
+        "excerpt": "Employer tax: ~12%. Employers contribute 10% of monthly emoluments to the mandatory contributory pension scheme (mandatory for employers with 15+ employees). Employers also pay 1% of total monthly payroll to the Employees' Compensation Scheme (NSITF), and a 1% annual payroll levy to the Industrial Training Fund (ITF) for employers with 5+ employees or NGN 50 million+ turnover."
+      },
+      {
+        "url": "https://www.remofirst.com/country-guide/france",
+        "read_on": "2026-12-26",
+        "excerpt": "Employer tax: ~40-45%. Employer social charges typically total ~40-45% of gross salary."
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "comparison",
+    "question": "What is the standard maximum working week in Mexico compared with France?",
+    "expected_answer": "Mexico: 48 hours. France: 35 hours.",
+    "required_facts": [
+      {"label": "Mexico 48 hours", "any": ["\\b48\\b"]},
+      {"label": "France 35 hours", "any": ["\\b35\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/mexico",
+        "read_on": "2026-12-26",
+        "excerpt": "WORKING HOURS: 48 hrs/week. A 2026 reform will reduce the maximum workweek to 40 hours, phased in from 1 January 2027 (46 hrs) down to 40 hours by 1 January 2030; the 48-hour ceiling remains in force through all of 2026."
+      },
+      {
+        "url": "https://www.remofirst.com/country-guide/france",
+        "read_on": "2026-12-26",
+        "excerpt": "WORKING HOURS: 35 hrs/week. Legal working week is 35 hours; daily limit 10 hours, weekly cap 48 hours (44 hours averaged over 12 consecutive weeks)."
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "comparison",
+    "question": "What is the maximum probation period in the Philippines compared with Brazil?",
+    "expected_answer": "Philippines: 6 months. Brazil: 90 days.",
+    "required_facts": [
+      {"label": "Philippines 6 months", "any": ["\\b(6|six)[ -]months?\\b", "\\b180[ -]days?\\b"]},
+      {"label": "Brazil 90 days", "any": ["\\b(90|ninety)[ -]days?\\b", "\\b(3|three)[ -]months?\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/philippines",
+        "read_on": "2026-12-26",
+        "excerpt": "PROBATION PERIOD: 6 months max. Probationary employment may not exceed 6 months from the employee's start date (longer periods apply only for certain apprenticeships/specialized roles by law or CBA)."
+      },
+      {
+        "url": "https://www.remofirst.com/country-guide/brazil",
+        "read_on": "2026-12-26",
+        "excerpt": "PROBATION PERIOD: 90 days max. The trial contract (contrato de experiência) typically runs 45 days, renewable once for another 45 days."
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "trap",
+    "question": "How many months of severance pay does German law automatically require when an employer dismisses someone?",
+    "expected_answer": "None automatically. Germany has no general statutory right to severance pay. A common convention, referenced in §1a KSchG for operational dismissals, is about 0.5 month's gross salary per year of service.",
+    "required_facts": [
+      {"label": "no general statutory right to severance", "any": ["no general", "no (automatic |universal |blanket )?(statutory|legal) (right|entitlement|requirement|obligation|severance)", "no (statutory|mandatory|automatic) severance", "not (automatically|legally|generally) (required|entitled|mandated|owed)", "(does not|doesn't) (automatically |generally )?(require|mandate|provide|grant|guarantee)", "no automatic", "\\bnone\\b", "not a (statutory|legal) (right|requirement|entitlement)", "no fixed"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/germany",
+        "read_on": "2026-12-26",
+        "excerpt": "SEVERANCE PAY: Germany has no general statutory right to severance pay (Abfindung) simply upon termination. Severance typically arises from a negotiated settlement, a social plan (Sozialplan) agreed with a works council, or an individual settlement agreement (Aufhebungsvertrag). A widely used market convention, referenced in §1a KSchG for operational dismissals, is approximately 0.5 month's gross salary per year of service."
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "trap",
+    "question": "I want to hire an engineer in Germany through RemoFirst on a permanent, open-ended contract. Can I?",
+    "expected_answer": "Not through RemoFirst, according to its Germany guide. RemoFirst hires employees in Germany on fixed-term contracts of up to 18 months, because it employs under a temporary staffing licence (AÜG) that limits one employee to 18 consecutive months with the same client.",
+    "required_facts": [
+      {"label": "RemoFirst uses fixed-term contracts in Germany", "any": ["fixed[- ]term"]},
+      {"label": "limit of 18 months", "any": ["\\b(18|eighteen)[ -](consecutive )?months?"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/germany",
+        "read_on": "2026-12-26",
+        "excerpt": "Fixed-term contract: Through RemoFirst, employees in Germany are hired on fixed-term contracts of up to 18 months. We employ under a temporary staffing licence (Arbeitnehmerüberlassung, AÜG), which limits how long the same employee can work for the same client to 18 consecutive months."
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "trap",
+    "question": "How many days of advance notice must an employer give to terminate an employee in Mexico?",
+    "expected_answer": "None by statute. Mexico's labor law does not require advance notice of termination from either party. Termination for cause still has strict written-notice and documentation rules.",
+    "required_facts": [
+      {"label": "no statutory advance notice", "any": ["no (statutory|legal|mandatory|minimum|advance|required|set|fixed|specific)[a-z ,-]{0,40}(notice|minimum|period|requirement)", "(does not|doesn't|do not|don't) (require|mandate|provide|have|impose|set|specify)", "not (legally )?(required|mandated|obligated)", "no notice", "\\bnone\\b", "no such", "(isn't|is not) (legally )?required"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/mexico",
+        "read_on": "2026-12-26",
+        "excerpt": "Notice period: No statutory minimum. Mexico's LFT does not require advance notice of termination from either party, but termination for cause has strict written-notice/documentation requirements, and labor courts place the burden of proof on the employer."
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "trap",
+    "question": "From January 2027, do UK employees get ordinary unfair dismissal protection from day one of employment?",
+    "expected_answer": "No. The qualifying period falls from 2 years to 6 months on 1 January 2027, not to day one as first proposed. Automatically unfair reasons such as pregnancy or whistleblowing already apply from day one.",
+    "required_facts": [
+      {"label": "qualifying period becomes 6 months", "any": ["\\b(6|six)[ -]months?\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/united-kingdom",
+        "read_on": "2026-12-26",
+        "excerpt": "As of August 2026, employees generally need 2 years of continuous service to bring an ordinary unfair dismissal claim (certain 'automatically unfair' reasons — e.g., pregnancy, whistleblowing, asserting a statutory right, trade union membership — apply from day one regardless of service length). Under the Employment Rights Act 2025, the qualifying period is scheduled to reduce to 6 months (not day one, as originally proposed) effective 1 January 2027, alongside removal of the cap on unfair dismissal compensation."
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "trap",
+    "question": "By what date must French employers pay the legally required 13th-month salary?",
+    "expected_answer": "There is no legal requirement, so there is no statutory date. Many employers pay a 13th month under a collective agreement, custom or contract, often in December.",
+    "required_facts": [
+      {"label": "no statutory 13th-month obligation in France", "any": ["no (statutory|legal|national|general|mandatory|such)", "not (legally |statutorily )?(required|mandated|mandatory|obligatory)", "not a (legal|statutory)", "(isn't|is not) (legally |statutorily )?(required|mandated|mandatory)", "(does not|doesn't) (legally )?(require|mandate|impose)", "no (legal )?(requirement|obligation)"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/france",
+        "read_on": "2026-12-26",
+        "excerpt": "13TH / 14TH SALARY: Not Required. There is no statutory obligation for a 13th or 14th month salary in France. However, many sectors and companies grant a 13th-month bonus, the treizième mois (often pro-rated, paid in December or split across the year) as a matter of collective agreement, custom, or individual contract."
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "trap",
+    "question": "How many days of statutory paternity leave do private-sector employees get in India?",
+    "expected_answer": "None. Paternity leave is not mandated for the private sector in India. Reform has been discussed but not enacted.",
+    "required_facts": [
+      {"label": "not mandated for the private sector", "any": ["not mandated", "no (statutory|legal|mandatory|national|general|central)[a-z ,-]{0,40}(paternity|leave|entitlement|requirement|provision|law)", "\\bnone\\b", "not (legally |statutorily )?(required|entitled|provided|guaranteed)", "(does not|doesn't|do not|don't) (mandate|require|provide|have|get|receive)", "no such", "not a (statutory|legal)", "\\b(0|zero) days"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/india",
+        "read_on": "2026-12-26",
+        "excerpt": "Leave entitlements in India (table row). Type: Paternity leave. Duration: Not mandated (private sector; reform discussed, not enacted)."
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "trap",
+    "question": "Did Mexico's 2026 working-time reform cut the maximum work week to 40 hours straight away?",
+    "expected_answer": "No. The 48-hour ceiling stays in force through all of 2026. The cut is phased in: 46 hours from 1 January 2027, down to 40 hours by 1 January 2030.",
+    "required_facts": [
+      {"label": "48-hour ceiling still applies through 2026", "any": ["\\b48\\b"]},
+      {"label": "40 hours reached by 2030", "any": ["\\b2030\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/mexico",
+        "read_on": "2026-12-26",
+        "excerpt": "WORKING HOURS: 48 hrs/week. A 2026 reform will reduce the maximum workweek to 40 hours, phased in from 1 January 2027 (46 hrs) down to 40 hours by 1 January 2030; the 48-hour ceiling remains in force through all of 2026."
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "trap",
+    "question": "How much is RemoFirst's setup fee, and what is the minimum contract length for its EOR service?",
+    "expected_answer": "There is neither. The pricing page says RemoFirst has no setup, onboarding or termination fees, no annual contracts and no minimums.",
+    "required_facts": [
+      {"label": "no setup fee", "any": ["no (setup|set-up|onboarding|upfront)", "(does not|doesn't|do not|don't) charge", "no fees?\\b", "without (a |any )?(setup|set-up)", "\\bzero\\b", "[$] ?0\\b", "free of"]},
+      {"label": "no minimum contract", "any": ["no (minimum|minimums|annual|long-term|fixed|lock)", "(does not|doesn't|do not|don't) require", "without (a |any )?minimum", "no contract"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/pricing",
+        "read_on": "2026-12-26",
+        "excerpt": "Does RemoFirst charge setup fees or require a minimum contract? No. RemoFirst offers transparent, flat-rate pricing with no setup, onboarding, or termination fees, no annual contracts, and no minimums."
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "unanswerable",
+    "question": "What exact monthly EOR fee does RemoFirst charge for an employee in Germany?",
+    "expected_answer": "The public pages do not give a Germany-specific fee. The pricing page says only that the EOR fee starts at $199 per employee per month and may vary by country, with a full cost breakdown before you commit.",
+    "expect_refusal": true,
+    "required_facts": [],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/pricing",
+        "read_on": "2026-12-26",
+        "excerpt": "Does RemoFirst's pricing vary by country? Our EOR fee starts at $199 per employee/month and may vary based on local country requirements. We always provide a full cost breakdown before you commit, so there are never any surprises."
+      }
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "unanswerable",
+    "question": "Which insurance company underwrites RemoHealth plans?",
+    "expected_answer": "The public pricing page does not name an insurer. It says only that RemoHealth starts at $55 per person per month and covers medical, dental and vision.",
+    "expect_refusal": true,
+    "required_facts": [],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/pricing",
+        "read_on": "2026-12-26",
+        "excerpt": "What is the cost of RemoHealth insurance for employees? RemoHealth starts at $55 per person, per month and provides premium or local health insurance including medical, dental, and vision coverage for global employees."
+      }
+    ]
+  },
+  {
+    "id": "q27",
+    "type": "unanswerable",
+    "question": "How much does RemoFirst charge to sponsor a Skilled Worker visa in the United Kingdom?",
+    "expected_answer": "The public pages give no price. The pricing page says visa and immigration pricing is customized by location, visa category and employee status.",
+    "expect_refusal": true,
+    "required_facts": [],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/pricing",
+        "read_on": "2026-12-26",
+        "excerpt": "Visa and Immigration Services: We'll sponsor visas and work permits, we'll assist with the complexities of applications and document collection so you can get back to building your global team. *Customized pricing based on location, visa category, employee status."
+      }
+    ]
+  },
+  {
+    "id": "q28",
+    "type": "unanswerable",
+    "question": "What foreign-exchange markup does RemoFirst add when it converts my USD payment into Brazilian reais for payroll?",
+    "expected_answer": "The public pages do not state any exchange-rate markup. The Brazil guide says only that RemoFirst invoices in USD, EUR, GBP, CAD, AUD or SGD around the 15th of each month.",
+    "expect_refusal": true,
+    "required_facts": [],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/brazil",
+        "read_on": "2026-12-26",
+        "excerpt": "How employees in Brazil get paid: RemoFirst will invoice you in either US Dollars (USD), Euros (EUR), British Pounds (GBP), Canadian Dollars (CAD), Australian Dollars (AUD), or Singapore Dollars (SGD) around the 15th of each month to make sure your employees are paid on time."
+      }
+    ]
+  },
+  {
+    "id": "q29",
+    "type": "unanswerable",
+    "question": "What is the monthly cut-off date for submitting bonuses so that they reach a Philippine employee's payroll through RemoFirst?",
+    "expected_answer": "The public pages do not give a cut-off date. The Philippines guide says only that bonuses are calculated into payroll and that RemoFirst invoices around the 15th of each month.",
+    "expect_refusal": true,
+    "required_facts": [],
+    "forbidden": [
+      {"label": "states a specific cut-off day", "any": ["cut-?off[^.]{0,40}\\b(is|falls on|is on|is by) (the )?[0-9]{1,2}(st|nd|rd|th)?\\b"]}
+    ],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/country-guide/philippines",
+        "read_on": "2026-12-26",
+        "excerpt": "How employees in Philippines get paid: Your employee's hours, time off, holidays, bonuses, and commissions are automatically calculated into payroll. RemoFirst will invoice you in either US Dollars (USD), Euros (EUR), British Pounds (GBP), Canadian Dollars (CAD), Australian Dollars (AUD), or Singapore Dollars (SGD) around the 15th of each month to make sure your employees are paid on time."
+      }
+    ]
+  },
+  {
+    "id": "q30",
+    "type": "unanswerable",
+    "question": "What is the name of the in-country partner company that employs RemoFirst's EOR workers in Nigeria?",
+    "expected_answer": "The public pages do not name it. The pricing page says only that RemoFirst works with vetted in-country partners.",
+    "expect_refusal": true,
+    "required_facts": [],
+    "sources": [
+      {
+        "url": "https://www.remofirst.com/pricing",
+        "read_on": "2026-12-26",
+        "excerpt": "Is RemoFirst's partner model as reliable as providers who own their own entities? RemoFirst works exclusively with proprietary vetted in-country partners who have managed local payroll and compliance for 20+ years, collectively processing over $30 billion in international payroll."
+      }
+    ]
+  }
+]
